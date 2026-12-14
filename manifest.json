@@ -1,23 +1,23 @@
 {
  "schemaVersion": 2,
- "version": "2026.11.24.1",
- "publishedAt": "2026-11-24T07:50:26+07:00",
+ "version": "2026.12.14.1",
+ "publishedAt": "2026-12-14T15:45:01+07:00",
  "podkopVersion": "0.7.24",
  "engineVersion": "1.14.4-pdk-r28",
  "arch": "aarch64_cortex-a53",
  "notes": "",
  "installers": {
   "24.10": {
-   "file": "podkop-pe-2026.11.24.1-openwrt24.10.run",
-   "url": "https://github.com/moz9/podkop-patch-subscriptions/releases/download/pe-2026.11.24.1/podkop-pe-2026.11.24.1-openwrt24.10.run",
-   "sha256": "59f58a71ad6e099df9812dbddee698022b207e957511e08973444bb79f65dbe6",
-   "size": 9373324
+   "file": "podkop-pe-2026.12.14.1-openwrt24.10.run",
+   "url": "https://github.com/moz9/podkop-patch-subscriptions/releases/download/pe-2026.12.14.1/podkop-pe-2026.12.14.1-openwrt24.10.run",
+   "sha256": "b0df6cc367d92d474b013dd05aa71974000d8eb1ab186ea046d32f6fd84f2af7",
+   "size": 9442905
   },
   "25.12": {
-   "file": "podkop-pe-2026.11.24.1-openwrt25.12.run",
-   "url": "https://github.com/moz9/podkop-patch-subscriptions/releases/download/pe-2026.11.24.1/podkop-pe-2026.11.24.1-openwrt25.12.run",
-   "sha256": "509066b18e86abbaef4922a71e0aa2f508cad6407d266e7fc68d4a09f373520b",
-   "size": 9315168
+   "file": "podkop-pe-2026.12.14.1-openwrt25.12.run",
+   "url": "https://github.com/moz9/podkop-patch-subscriptions/releases/download/pe-2026.12.14.1/podkop-pe-2026.12.14.1-openwrt25.12.run",
+   "sha256": "768b0a58039faca589dbe97c7e97fcfcd91f3887336a94af904c0ba873b7a82a",
+   "size": 9385209
   }
  }
 }
